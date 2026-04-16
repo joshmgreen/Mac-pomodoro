@@ -1,0 +1,26 @@
+name: MacPomodoro
+options:
+  bundleIdPrefix: com.local
+  deploymentTarget:
+    macOS: "13.0"
+
+targets:
+  MacPomodoro:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - MacPomodoro
+    info:
+      path: MacPomodoro/Info.plist
+      properties:
+        LSUIElement: true
+        NSUserNotificationAlertStyle: alert
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.MacPomodoro
+        SWIFT_VERSION: "5.9"
+        MACOSX_DEPLOYMENT_TARGET: "13.0"
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_APP_SANDBOX: NO
+        INFOPLIST_FILE: MacPomodoro/Info.plist

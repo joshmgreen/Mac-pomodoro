@@ -1,0 +1,6 @@
+MacPomodoro.xcodeproj/
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+.claude/
